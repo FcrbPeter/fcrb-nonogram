@@ -1,5 +1,4 @@
 <script lang="ts">
-    import Gamepad2 from "lucide-svelte/icons/gamepad-2";
     import { page } from "$app/stores";
 </script>
 
@@ -12,7 +11,7 @@
             class="font-bold text-xl flex items-center gap-2 transition-opacity hover:opacity-80"
         >
             <div class="p-1.5 bg-primary rounded-md text-primary-foreground">
-                <Gamepad2 size={20} />
+                <img src="/favicon.png" alt="Logo" class="size-5" />
             </div>
             <span
                 class="bg-gradient-to-br from-foreground to-muted-foreground bg-clip-text text-transparent hidden sm:block"
@@ -28,7 +27,7 @@
                 遊戲
             </a>
             <a
-                href="https://github.com"
+                href="https://github.com/FcrbPeter/fcrb-nonogram"
                 target="_blank"
                 rel="noreferrer"
                 class="transition-colors hover:text-foreground hidden sm:block"
